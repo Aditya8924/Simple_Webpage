@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aditya Singh — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Aditya Singh</h1>
+      <p class="tagline">Software Enthusiast • Lifelong Learner</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro card">
+      <div class="intro__media">
+        <img src="https://picsum.photos/seed/aditya/600/600" alt="Portrait of Aditya Singh" />
+      </div>
+      <div class="intro__content">
+        <h2>About Me</h2>
+        <p>I'm Aditya Singh, a technology enthusiast who enjoys building clean, usable experiences on the web. I focus on writing maintainable code, learning new tools, and solving real problems with simple solutions.</p>
+        <p>Beyond code, I enjoy reading, exploring new places, and collaborating on projects that make a positive impact.</p>
+      </div>
+    </section>
+
+    <section class="links">
+      <a class="btn" href="#" aria-disabled="true">LinkedIn</a>
+      <a class="btn btn--secondary" href="#" aria-disabled="true">GitHub</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Aditya Singh. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
